@@ -1,0 +1,52 @@
+[
+  {
+    "type": "An táng",
+    "url": "/cac-goi-an-tang/goi-an-tang-tiet-kiem",
+    "name": "Gói An Táng Tiết Kiệm",
+    "highlight": "Chi phí tiết kiệm, nghi lễ chu đáo",
+    "alt": "Hình ảnh Gói An Táng Tiết Kiệm – dịch vụ tang lễ tiết kiệm tại Sinh Phúc",
+    "price": "70.000.000 đ",
+    "banner": "/assets/images/dich-vu-tang-le-tron-goi/dich-vu-an-tang-tiet-kiem.webp",
+    "description": "Gói An Táng Tiết Kiệm giúp tổ chức lễ tang chu đáo, trang nghiêm với chi phí tiết kiệm nhưng vẫn đảm bảo đầy đủ nghi thức cơ bản."
+  },
+  {
+    "type": "An táng",
+    "url": "/cac-goi-an-tang/goi-an-tang-tieu-chuan",
+    "name": "Gói An Táng Tiêu Chuẩn",
+    "highlight": "Trang nghiêm, tiết kiệm và đầy đủ nghi thức",
+    "alt": "Hình ảnh Gói An Táng Tiêu Chuẩn – dịch vụ tang lễ trang nghiêm tại Sinh Phúc",
+    "price": "85.000.000 đ",
+    "banner": "/assets/images/dich-vu-tang-le-tron-goi/dich-vu-an-tang-tieu-chuan.webp",
+    "description": "Gói An Táng Tiêu Chuẩn mang đến sự chu toàn, trang nghiêm và tiết kiệm, đảm bảo tang lễ diễn ra thuận lợi và đầy đủ nghi thức."
+  },
+  {
+    "type": "An táng",
+    "url": "/cac-goi-an-tang/goi-an-tang-trang-trong",
+    "name": "Gói An Táng Trang Trọng",
+    "highlight": "Chỉn chu, truyền thống và đầy đủ nghi lễ",
+    "alt": "Hình ảnh Gói An Táng Trang Trọng – dịch vụ tang lễ truyền thống tại Sinh Phúc",
+    "price": "110.000.000 đ",
+    "banner": "/assets/images/dich-vu-tang-le-tron-goi/dich-vu-an-tang-trang-trong.webp",
+    "description": "Gói An Táng Trang Trọng được thiết kế chỉn chu, với đầy đủ nghi lễ truyền thống, giúp tang lễ diễn ra trang nghiêm và trọn vẹn."
+  },
+  {
+    "type": "An táng",
+    "url": "/cac-goi-an-tang/goi-an-tang-cao-cap",
+    "name": "Gói An Táng Cao Cấp",
+    "highlight": "Đẳng cấp, riêng tư và tôn kính",
+    "alt": "Hình ảnh Gói An Táng Cao Cấp – dịch vụ tang lễ cao cấp tại Sinh Phúc",
+    "price": "140.000.000 đ",
+    "banner": "/assets/images/dich-vu-tang-le-tron-goi/dich-vu-an-tang-cao-cap.webp",
+    "description": "Gói An Táng Cao Cấp mang đến sự đẳng cấp, riêng tư và tôn kính, đảm bảo tang lễ trọn vẹn và đầy ý nghĩa."
+  },
+  {
+    "type": "An táng",
+    "url": "/cac-goi-an-tang/goi-an-tang-phuc-tho",
+    "name": "Gói An Táng Phúc Thọ",
+    "highlight": "Cá nhân hóa hoàn toàn theo nguyện vọng",
+    "alt": "Hình ảnh Gói An Táng Phúc Thọ – dịch vụ tang lễ cao cấp tại Sinh Phúc",
+    "price": "Liên hệ",
+    "banner": "/assets/images/dich-vu-tang-le-tron-goi/dich-vu-an-tang-phuc-tho.webp",
+    "description": "Gói An Táng Phúc Thọ là dịch vụ tang lễ đặc biệt, được cá nhân hóa hoàn toàn để vinh danh cuộc đời người đã khuất với sự trang nghiêm và tôn kính."
+  }
+]
