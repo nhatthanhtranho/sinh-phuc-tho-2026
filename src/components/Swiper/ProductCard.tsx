@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import React from 'react';
+import Link from "next/link";
+import React from "react";
 
 interface PropTypes {
   price: string;
@@ -14,8 +14,8 @@ interface PropTypes {
 }
 
 function formatPriceForSchema(priceStr: string): string {
-  if (!priceStr) return '';
-  return priceStr.replace(/[^\d]/g, '');
+  if (!priceStr) return "";
+  return priceStr.replace(/[^\d]/g, "");
 }
 
 const ProductCard: React.FC<PropTypes> = ({
@@ -30,7 +30,11 @@ const ProductCard: React.FC<PropTypes> = ({
   isNew,
 }) => {
   return (
-    <Link href={url} aria-label={`Xem chi tiết gói ${name}`} className="block h-full w-full">
+    <Link
+      href={url}
+      aria-label={`Xem chi tiết gói ${name}`}
+      className="block h-full w-full"
+    >
       <article
         itemScope
         itemType="https://schema.org/Product"
@@ -40,7 +44,9 @@ const ProductCard: React.FC<PropTypes> = ({
         <div className="relative aspect-5/3">
           <img
             src={banner}
-            alt={alt || `${name} - Gói dịch vụ ${type} trọn gói tại Sinh Phúc Thọ`}
+            alt={
+              alt || `${name} - Gói dịch vụ ${type} trọn gói tại Sinh Phúc Thọ`
+            }
             className="object-cover rounded-t"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             loading="lazy"
@@ -64,10 +70,10 @@ const ProductCard: React.FC<PropTypes> = ({
               </span>
             )}
 
-            <span className="text-xs font-semibold ml-auto">20/07/2025</span>
+            <span className="text-xs font-semibold ml-auto">18/03/2026</span>
           </div>
 
-          <h3 itemProp="name" className="mb-1">
+          <h3 itemProp="name" className="font-semibold text-xl">
             {name}
           </h3>
 
@@ -76,14 +82,17 @@ const ProductCard: React.FC<PropTypes> = ({
               itemProp="additionalProperty"
               itemScope
               itemType="https://schema.org/PropertyValue"
-              className=" line-clamp-1 mb-1"
+              className="line-clamp-1 mb-1 text-sm text-gray-700"
             >
               <span itemProp="value">{highlight}</span>
             </h4>
           )}
 
           {description && (
-            <p className="mb-2 text-sm line-clamp-3 flex-1" itemProp="description">
+            <p
+              className="mb-2 text-sm line-clamp-3 flex-1"
+              itemProp="description"
+            >
               {description}
             </p>
           )}
@@ -96,13 +105,17 @@ const ProductCard: React.FC<PropTypes> = ({
             className="text-slate-500 mb-2 text-sm tracking-wide"
           >
             <meta itemProp="priceValidUntil" content="2026-12-31" />
-            {price === 'Liên hệ' ? (
-              <strong className="text-gray-800 text-base tracking-wide" itemProp="price" content="0">
+            {price === "Liên hệ" ? (
+              <strong
+                className="text-gray-800 text-base tracking-wide"
+                itemProp="price"
+                content="0"
+              >
                 Liên hệ chi tiết
               </strong>
             ) : (
               <>
-                Giá chỉ từ:{' '}
+                Giá chỉ từ:{" "}
                 <strong
                   className="text-gray-800 text-base tracking-wide"
                   itemProp="price"
@@ -114,27 +127,49 @@ const ProductCard: React.FC<PropTypes> = ({
             )}
 
             {/* Schema meta */}
-            <meta itemProp="availability" content="https://schema.org/InStock" />
+            <meta
+              itemProp="availability"
+              content="https://schema.org/InStock"
+            />
             <meta itemProp="priceCurrency" content="VND" />
             <meta itemProp="brand" content="Sinh Phúc Thọ" />
 
             {/* Shipping Details */}
-            <div itemProp="shippingDetails" itemScope itemType="https://schema.org/OfferShippingDetails">
-              <div itemProp="shippingDestination" itemScope itemType="https://schema.org/DefinedRegion">
+            <div
+              itemProp="shippingDetails"
+              itemScope
+              itemType="https://schema.org/OfferShippingDetails"
+            >
+              <div
+                itemProp="shippingDestination"
+                itemScope
+                itemType="https://schema.org/DefinedRegion"
+              >
                 <meta itemProp="addressCountry" content="VN" />
                 <meta itemProp="addressRegion" content="Ho Chi Minh" />
                 <meta itemProp="postalCodeRange" content="700000" />
               </div>
-              <div itemProp="shippingRate" itemScope itemType="https://schema.org/MonetaryAmount">
+              <div
+                itemProp="shippingRate"
+                itemScope
+                itemType="https://schema.org/MonetaryAmount"
+              >
                 <meta itemProp="value" content="0" />
                 <meta itemProp="currency" content="VND" />
               </div>
             </div>
 
             {/* Return Policy */}
-            <div itemProp="hasMerchantReturnPolicy" itemScope itemType="https://schema.org/MerchantReturnPolicy">
+            <div
+              itemProp="hasMerchantReturnPolicy"
+              itemScope
+              itemType="https://schema.org/MerchantReturnPolicy"
+            >
               <meta itemProp="applicableCountry" content="VN" />
-              <meta itemProp="returnPolicyCategory" content="https://schema.org/NoReturns" />
+              <meta
+                itemProp="returnPolicyCategory"
+                content="https://schema.org/NoReturns"
+              />
             </div>
           </div>
 
